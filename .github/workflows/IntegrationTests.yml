@@ -41,7 +41,7 @@ jobs:
         run: sudo apt-get update -y -qq && sudo apt-get install -y -qq ninja-build
 
       - name: Setup Ccache
-        uses: hendrikmuhs/ccache-action@bdb258aa068f1037d00b0baa8b3e1d90127098cf #main
+        uses: hendrikmuhs/ccache-action@7a086ec463e79a46f173aacea60e084d24536afa #main
         with:
           key: ${{ github.job }}
           save: ${{ github.ref == 'refs/heads/main' || github.repository != 'duckdb/duckdb-webdav' }}
